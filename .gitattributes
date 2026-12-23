@@ -1,0 +1,3 @@
+# Keep the original bytes for the input checksums, even with core.autocrlf.
+data/*.csv -text
+features/*.npz binary

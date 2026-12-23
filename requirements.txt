@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.1.1+cu121
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.6.1
+lightgbm==4.6.0
+threadpoolctl==3.2.0
